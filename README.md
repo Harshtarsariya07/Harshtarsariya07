@@ -29,7 +29,7 @@ My work focuses on understanding application weaknesses, validating security imp
 | API Security | API VAPT, Broken Access Control, Business Logic Testing |
 | Vulnerability Assessment | Vulnerability Identification, Validation, Risk Assessment |
 | Penetration Testing | Web Applications, APIs, Infrastructure |
-| Vulnerability Research | RCE, SQLi, XSS, Path Traversal, SSRF |
+| Vulnerability Research | RCE, SQLi, XSS, SSRF, Path Traversal |
 | Security Engineering | Secure Coding, Code Review, Security Hardening |
 | Security Automation | Python Scripting, Security Tool Development |
 | Security Monitoring | SIEM, SOAR, Threat Detection, Incident Response |
@@ -53,33 +53,48 @@ My research interests include identifying, validating, and understanding securit
 - Business Logic Vulnerabilities
 - API Security Issues
 
+### Selected Security Research
+
+| Technology | Vulnerability | Impact |
+|---|---|---|
+| Spring Framework (Spring4Shell) | Remote Code Execution (RCE) | Server-side code execution |
+| GeoServer | Remote Code Execution (RCE) | Server-side code execution |
+
 My approach emphasizes vulnerability validation, impact assessment, technical documentation, and responsible disclosure.
 
 ---
 
 ## 📢 Public Security Disclosures
 
-I believe responsible vulnerability disclosure plays an important role in improving the security of the open-source ecosystem.
+I believe responsible vulnerability disclosure plays an important role in improving the security of web applications and public-facing digital infrastructure.
 
-I actively explore security weaknesses in web applications, software platforms, and open-source projects.
+I actively research security weaknesses and follow responsible reporting practices to help organizations identify and remediate vulnerabilities.
 
-**My disclosure approach:**
+### 🏛️ NHRC Government Portal — SQL Injection
 
-- Responsible reporting to project maintainers.
-- Clear vulnerability documentation and impact assessment.
-- Coordinated disclosure and remediation.
-- Respect for security policies and disclosure timelines.
-- Public technical details only when disclosure is appropriate.
+**Target:** National Human Rights Commission (NHRC) Government Portal
 
-### Published Security Advisories
+**Vulnerability:** SQL Injection (SQLi)
 
-Only verified and publicly disclosed findings will be listed here.
+**Disclosure:** Publicly Disclosed
 
-| Project | Vulnerability | Severity | Disclosure |
-|---|---|---|---|
-| Public advisories will be added here | — | — | — |
+**Research Contribution:**
 
-*Private reports, pending disclosures, and sensitive exploit details are intentionally excluded.*
+- Identified a SQL Injection vulnerability in the NHRC government portal.
+- Conducted security validation and impact assessment.
+- Documented the finding and its potential security implications.
+- Followed responsible vulnerability disclosure practices.
+- Reported the vulnerability through the appropriate channels.
+
+### Responsible Disclosure Approach
+
+- Identifying and validating security vulnerabilities.
+- Assessing technical impact and severity.
+- Preparing structured vulnerability reports and supporting evidence.
+- Coordinating with relevant authorities and maintainers.
+- Supporting remediation and responsible public disclosure.
+
+*Sensitive technical details and exploit reproduction steps are intentionally withheld.*
 
 ---
 
@@ -193,7 +208,7 @@ Exploring backend engineering, application architecture, design patterns, REST A
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with cybersecurity professionals, security researchers, open-source maintainers, and organizations working on application security.
+I'm interested in connecting with cybersecurity professionals, security researchers, open-source maintainers, and organizations working on application security.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HarshTarsariya07)
 [![Arcentiq](https://img.shields.io/badge/Arcentiq-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arcentiq.com)
